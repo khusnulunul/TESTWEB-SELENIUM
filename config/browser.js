@@ -1,0 +1,23 @@
+const BROWSER = {
+
+  name: 'chrome',
+
+  options: {
+    headless: true,
+    args: [
+      '--no-sandbox',
+      '--disable-dev-shm-usage',
+      '--disable-gpu',
+      '--window-size=1920,1080'
+    ]
+  },
+
+  headed: {
+    headless: false,
+    args: [
+      '--window-size=1920,1080'
+    ]
+  }
+};
+
+module.exports = BROWSER;
